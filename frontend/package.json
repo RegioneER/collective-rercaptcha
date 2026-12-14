@@ -4,7 +4,7 @@
   "description": "Integration with rercaptcha in Plone",
   "author": "RedTurtle Technology",
   "homepage": "https://github.com/RegioneER/collective-rercaptcha",
-  "license": "MIT",
+  "license": "GPL-2.0-only",
   "keywords": [
     "volto-addon",
     "volto",

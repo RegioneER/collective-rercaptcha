@@ -4,7 +4,7 @@ Volto add-on that protects public forms from spam with a privacy-friendly, proof
 
 [![npm](https://img.shields.io/npm/v/@regioneer/volto-collective-rercaptcha)](https://www.npmjs.com/package/@regioneer/volto-collective-rercaptcha)
 [![CI](https://github.com/RegioneER/collective-rercaptcha/actions/workflows/main.yml/badge.svg)](https://github.com/RegioneER/collective-rercaptcha/actions/workflows/main.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#license)
+[![License: GPL-2.0-only](https://img.shields.io/badge/license-GPL--2.0--only-blue.svg)](#license)
 
 This is the frontend part of [collective-rercaptcha](https://github.com/RegioneER/collective-rercaptcha).
 It works together with the Plone add-on [`collective.rercaptcha`](https://github.com/RegioneER/collective-rercaptcha/tree/main/backend), which holds the configuration and verifies the tokens on the server.
@@ -186,4 +186,4 @@ This product was developed by the [RedTurtle Technology](https://www.redturtle.i
 
 ## License
 
-This package is licensed under the [MIT license](https://opensource.org/licenses/MIT).
+This package is licensed under the [GNU General Public License, version 2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html) (`GPL-2.0-only`), the same license as the `collective.rercaptcha` backend.

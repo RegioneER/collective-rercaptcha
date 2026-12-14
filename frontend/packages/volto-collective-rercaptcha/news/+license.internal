@@ -1,0 +1,1 @@
+Relicense the add-on under GPL-2.0-only, the same license as the backend, and ship the license text in the npm package: it was declared MIT.
